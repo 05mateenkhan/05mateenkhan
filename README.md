@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=7aa2f7&height=200&section=header&text=Abdul%20Mateen%20Khan&fontSize=60&fontAlignY=40&animation=fadeIn&fontColor=ffffff" alt="Header" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Machine+Learning+Engineer;Scalable+AI+Systems+Architect;Data-Driven+Solution+Builder" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=AI+Backened+Engineer;Scalable+AI+Systems+Architect;Data-Driven+Solution+Builder" alt="Typing SVG" />
 
 <p align="center">
   <b>Passionate about bridging the gap between raw data and production-ready AI.</b> <br>
